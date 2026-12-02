@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Кабинет клиента Seven Way (демо)</title>
+<meta name="description" content="Демо для Seven Way: где машина клиента, оплаты, фото и документы и как это видит менеджер.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Кабинет клиента Seven Way (демо)">
+<meta property="og:description" content="Где машина, оплаты, фото и документы. Менеджер отмечает точку маршрута, клиент сразу видит её у себя.">
+<meta property="og:url" content="https://rage213.github.io/demo-sevenway/">
+<meta property="og:image" content="https://rage213.github.io/demo-sevenway/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1c2a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Seven Way">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="client">
+<div class="demobar">
+  <div class="demobar__in">
+    <p class="demobar__t"><b>Демо</b><span class="demobar__long"> кабинета для Seven Way</span></p>
+    <div class="seg seg--bar" role="group" aria-label="Чей экран показать">
+      <button type="button" data-act="view" data-view="client" aria-pressed="true">Клиент</button>
+      <button type="button" data-act="view" data-view="mgr" aria-pressed="false">Менеджер</button>
+    </div>
+    <button type="button" class="demobar__reset" data-act="reset">Сбросить</button>
+  </div>
+</div>
+
+<div class="desk">
+  <section class="mgr" id="mgr" aria-label="Экран менеджера"></section>
+  <section class="phone" aria-label="Кабинет клиента на телефоне">
+    <div class="app" id="app">
+      <header class="app__hd">
+        <img class="app__mark" src="icons/mark.png" alt="" width="30" height="31">
+        <p class="app__brand"><b>Seven Way</b><small>Мой заказ</small></p>
+        <p class="app__who" id="appWho"></p>
+      </header>
+      <h1 class="vh">Кабинет клиента Seven Way</h1>
+      <main class="app__main" id="appMain"></main>
+      <nav class="tabbar" id="tabbar" aria-label="Разделы кабинета"></nav>
+      <div class="tg" id="tg" role="status" aria-live="polite" hidden></div>
+    </div>
+  </section>
+</div>
+
+<div class="snack" id="snack" role="status" aria-live="polite" hidden></div>
+<div class="sheet" id="sheet" hidden></div>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Фото из сервиса" hidden></div>
+<noscript><p class="nojs">Демо работает с включённым JavaScript.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
